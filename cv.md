@@ -148,6 +148,12 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 **significance:** This edited volume offers a thorough exploration of the unique nature of Latin America's approach to scholarly communication; an approach that results in nearly universal open access. The book is the culmination of my dissertation project, where I shed light on the value of Latin America's Approach to Open Access, including the surprising finding that ⅓ of downloads to Latin American journals come from non-academics.
 
 ## MEDIA COVERAGE
+*El País*. [Questions mount over the world’s biggest scientific journal: 50,000 papers a year, AI-driven errors and millions in revenue](https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html)| Nov 30, 2026
+
+*The Conversation*. [Recherche : les grands éditeurs commerciaux demeurent hégémoniques dans l’écosystème scientifique, mais leur rôle évolue](https://theconversation.com/recherche-les-grands-editeurs-commerciaux-demeurent-hegemoniques-dans-lecosysteme-scientifique-mais-leur-role-evolue-291628)| Nov 16, 2026
+
+*University World News* [Open access fees could deepen global research inequalities](https://www.universityworldnews.com/post.php?story=20261030130035677)| Oct 30, 2026
+
 *Nature*. [Hundreds of ‘free’ academic journals have started charging fees](https://www.nature.com/articles/d41586-026-02818-5)| Sept 22, 2026
 
 *Science*. [U.S. agencies aren’t ready for the rising cost of making research papers free, report warns](https://www.science.org/content/article/u-s-agencies-aren-t-ready-rising-cost-making-research-papers-free-report-warns)| May 22, 2026
