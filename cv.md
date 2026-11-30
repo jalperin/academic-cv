@@ -154,7 +154,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *University World News*, [Open access fees could deepen global research inequalities](https://www.universityworldnews.com/post.php?story=20261030130035677) | Oct 30, 2026
 
-*Nature*, [Hundreds of ‘free’ academic journals have started charging fees](https://www.nature.com/articles/d41586-026-02818-5) | Sept 22, 2026
+*Nature Index*, [Hundreds of ‘free’ academic journals have started charging fees](https://www.nature.com/articles/d41586-026-02818-5) | Sept 22, 2026
 
 *Science*, [U.S. agencies aren’t ready for the rising cost of making research papers free, report warns](https://www.science.org/content/article/u-s-agencies-aren-t-ready-rising-cost-making-research-papers-free-report-warns) | May 22, 2026
 
@@ -166,7 +166,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Nature*, [To reform universities, first tackle global rankings](https://www.nature.com/articles/d41586-025-03636-x) | Nov 12, 2025
 
-*NiemanLab*, [Why right-wing authoritarians share news](https://www.niemanlab.org/2025/10/why-right-wing-authoritarians-share-news/) | Oct 17, 2025
+*NiemanLab*, [Why right-wing authoritarians share news](https://www.niemanlab.org/2025/10/why-right-wing-authoritarians-share-news/) | Oct 15, 2025
 
 *The Journalist’s Resource*, [Study sheds light on journalists’ knowledge of predatory journals](https://journalistsresource.org/home/study-sheds-light-on-journalists-knowledge-of-predatory-journals/) | Sep 30, 2025
 
@@ -176,7 +176,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Retraction Watch*, [Weekend reads: ‘Europe’s largest paper mill?’; the ‘Paper Mill Iceberg’ of cancer research; why is Trump gutting research integrity agencies?](https://retractionwatch.com/2025/09/06/weekend-reads-europe-largest-paper-mill-cancer-research-trump-gutting-research-integrity-agencies/) | Sep 6, 2025
 
-*Canadian Press [Globe and Mail, Toronto Star, CBC News, CTV News, Financial Post, CityNews Toronto, and others]*, [Canadians in several cities join ‘Tesla Takedown’ protests against Musk, Trump](https://www.thecanadianpressnews.ca/national/canadians-in-several-cities-join-tesla-takedown-protests-against-musk-trump/article_f8b59428-28ab-54d0-8398-fdef69fcc488.html) | Mar 13, 2025
+*Canadian Press [Globe and Mail, Toronto Star, CBC News, CTV News, Financial Post, CityNews Toronto, and others]*, [Canadians in several cities join ‘Tesla Takedown’ protests against Musk, Trump](https://www.thecanadianpressnews.ca/national/canadians-in-several-cities-join-tesla-takedown-protests-against-musk-trump/article_f8b59428-28ab-54d0-8398-fdef69fcc488.html) | Mar 16, 2025
 
 *Wall Street Journal*, [Scientists Take on Scholarly Journals With Walkouts, Scathing Letters and Delistings](https://www.wsj.com/business/media/scientific-journals-quality-publishers-6399fc95) | Mar 13, 2025
 
@@ -189,11 +189,11 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *El País*, [Scientists paid large publishers over $1 billion in four years to have their studies published with open access](https://english.elpais.com/science-tech/2023-11-21/scientists-paid-large-publishers-over-1-billion-in-four-years-to-have-their-studies-published-with-open-access.html) | Nov 21, 2023
 
-*The Scholarly Kitchen*, Kitchen Essentials: An Interview with Juan Pablo Alperin and John Willinsky of PKP | Nov 7, 2023
+*The Scholarly Kitchen*, [Kitchen Essentials: An Interview with Juan Pablo Alperin and John Willinsky of PKP](https://scholarlykitchen.sspnet.org/2023/11/07/kitchen-essentials-an-interview-with-juan-pablo-alperin-and-john-willinsky-of-pkp/) | Nov 7, 2023
 
 *Nature News*, [Open-access reformers launch next bold publishing plan](https://www.nature.com/articles/d41586-023-03342-6) | Oct 31, 2023
 
-*Chinese Social Science Today Newspaper*, [New paradigm to improve science communication](https://epaper.csstoday.net/epaper/read.do?m=i&iid=6493&eid=45978&sid=212785&idate=12_2023-02-08) | Feb 3, 2023
+*Chinese Social Science Today Newspaper*, New paradigm to improve science communication | Feb 3, 2023
 
 *National Association of Science Writers News*, [Science writers should be careful when reporting on preprint studies](https://www.nasw.org/article/science-writers-2022-sciwri22-nasw-conference-preprints-covid-best-practices-strategies-journalists-pios) | Dec 19, 2022
 
@@ -207,13 +207,15 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *The Tyee*, [BC is creating confusion with COVID communications](https://thetyee.ca/News/2022/01/26/BC-Creating-Confusion-COVID-Communications-Say-Critics/) | Jan 26, 2022
 
-*SFU Research*, Top 21 of 2021: SFU scholars making an impact | Jan 3, 2022
+*SFU Research*, [Top 21 of 2021: SFU scholars making an impact](https://www.sfu.ca/research/research-impact/performance-excellence/scholarly-impact-of-the-week/scholarly-impact-stories/2021/12/top-21-of-2021--sfu-scholars-making-an-impact.html) | Jan 3, 2022
 
-*Journalist’s Resource*, [News media outlets vary widely in how they cover preprint studies, new research finds](https://journalistsresource.org/health/how-media-cover-preprint-studies/) | Jan 26, 2021
+*FiveThirtyEight*, [How Science Moved Beyond Peer Review During The Pandemic](https://www.infodocket.com/2021/07/09/fivethirtyeight-on-how-science-moved-beyond-peer-review-during-the-pandemic/) | Jul 8, 2021
 
-*Science Magazine*, [Media outlets inconsistently mention uncertain status of COVID-19 preprints](https://www.sciencemag.org/news/2021/01/media-outlets-inconsistently-mention-uncertain-status-covid-19-preprints) | Jan 21, 2021
+*Press Gazette*, [Covid-19 and the rise in news misinformation](https://www.pressgazette.co.uk/covid-19-rise-in-news-misinformation-data/) | Apr 15, 2021
 
-*FiveThirtyEight*, [How Science Moved Beyond Peer Review During The Pandemic](https://fivethirtyeight.com/features/how-science-moved-beyond-peer-review-during-the-pandemic/) | Jul 8, 2021
+*News1130*, [B.C.’s lack of COVID-19 social media messaging leading to uninformed youth: experts](https://www.citynews1130.com/2021/04/07/criticism-over-bc-covid-social-media-communication/) | Apr 7, 2021
+
+*CityTV*, Criticism over B.C.’s COVID social media communication | Apr 2, 2021
 
 *Times Higher Education*, [Journalists ‘gloss over’ preprints’ unreliability](https://www.timeshighereducation.com/news/journalists-gloss-over-preprints-unreliability) | Feb 12, 2021
 
@@ -221,19 +223,13 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Science Magazine*, [Media outlets inconsistently mention uncertain status of COVID-19 preprints](https://www.sciencemag.org/news/2021/01/media-outlets-inconsistently-mention-uncertain-status-covid-19-preprints) | Jan 21, 2021
 
-*Academia.ca*, [Today’s Top Ten: Preprints and the spread of information about COVID-19](https://www.academica.ca/top-ten/preprints-and-spread-information-about-covid-19-alperin-fleerackers): Alperin, Fleerackers | Jan 20, 2021
+*Academia.ca*, Today’s Top Ten: Preprints and the spread of information about COVID-19 | Jan 20, 2021
 
 *Inside Higher Ed*, [Pivotal Year for Preprints](https://www.insidehighered.com/news/2021/01/20/pandemic-brought-new-attention-preprints) | Jan 19, 2021
 
-*National Post [Conversation Canada article](https://nationalpost.com/pmn/news-pmn/in-the-rush-for-coronavirus-information-unreviewed-scientific-papers-are-being-publicized); also syndicated by: Yahoo! News, MedicalXpress, Family Medicine, EconoTimes, Infosurhoy, Family News Times, National Interest, Science Alert, Foreign Affairs New Zealand, Global Advisors, and more]*, [In the rush for coronavirus information, unreviewed scientific papers are being publicize] | Jan 13, 2021
+*National Post [Conversation Canada article](https://theconversation.com/in-the-rush-for-coronavirus-information-unreviewed-scientific-papers-are-being-publicized-152912); also syndicated by: Yahoo! News, MedicalXpress, Family Medicine, EconoTimes, Infosurhoy, Family News Times, National Interest, Science Alert, Foreign Affairs New Zealand, Global Advisors, and more]*, [In the rush for coronavirus information, unreviewed scientific papers are being publicize] | Jan 13, 2021
 
 *Science Media Centre of Canada*, [About half of media stories fail to label “preprint” COVID-19 research](https://us2.campaign-archive.com/?u=f8776bdee0c889f21ed0d1687&id=4727de560f) | Jan 12, 2021
-
-*News1130*, [B.C.’s lack of COVID-19 social media messaging leading to uninformed youth: experts](https://www.citynews1130.com/2021/04/07/criticism-over-bc-covid-social-media-communication/) | Apr 7, 2021
-
-*CityTV*, [Criticism over B.C.’s COVID social media communication](https://www.facebook.com/watch/?v=448429069604683) | Apr 2, 2021
-
-*Press Gazette*, [Covid-19 and the rise in news misinformation](https://www.pressgazette.co.uk/covid-19-rise-in-news-misinformation-data/) | Apr 15, 2021
 
 *Nature Index*, [The allure of the journal impact factor holds firm, despite its flaws](https://www.natureindex.com/news-blog/allure-journal-impact-factor-holds-firm-despite-flaws) | Aug 29, 2019
 
@@ -245,47 +241,47 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Nature News*, [Impact factors are still widely used in academic evaluations](https://www.nature.com/articles/d41586-019-01151-4) | Apr 11, 2019
 
-*The Conversation*, [University of California’s break with the biggest academic publisher could shake up scholarly publishing for good](https://theconversation.com/university-of-californias-break-with-the-biggest-academic-publisher-could-shake-up-scholarly-publishing-for-good-112941) | Mar 8, 2019
+*The Conversation*, [University of California’s break with the biggest academic publisher could shake up scholarly publishing for good](https://theconversation.com/university-of-californias-break-with-the-biggest-academic-publisher-could-shake-up-scholarly-publishing-for-good-112941) | Mar 7, 2019
 
-*Chronicle of Higher Education*, As Scholars Are Driven to Less Prestigious Journals, New Measures of Quality Emerge | Feb 17, 2019
+*The Chronicle of Higher Education*, [As Scholars Are Driven to Less Prestigious Journals, New Measures of Quality Emerge](https://www.chronicle.com/article/as-scholars-are-driven-to-less-prestigious-journals-new-measures-of-quality-emerge/) | Feb 17, 2019
 
-*Chronicle of Higher Education*, [Do Universities Value Public Engagement? Not Much, Their Policies Suggest](https://www.chronicle.com/article/Do-Universities-Value-Public/244748) | Oct 8, 2018
+*The Chronicle of Higher Education*, [Do Universities Value Public Engagement? Not Much, Their Policies Suggest](https://www.chronicle.com/article/Do-Universities-Value-Public/244748) | Oct 8, 2018
 
-*Inside Higher Education*, Promotion Standards and Public Engagement | Oct 5, 2018
+*Inside Higher Ed*, [Promotion Standards and Public Engagement](https://www.insidehighered.com/quicktakes/2018/10/05/promotion-standards-and-public-engagement) | Oct 4, 2018
 
 *Nature News*, [University tenure decisions still gloss over scientists’ public outreach](https://www.nature.com/articles/d41586-018-06906-z) | Oct 4, 2018
 
-*LSE Impact Blog*, Making research evaluation processes in Europe more transparent | Jul 7, 2018
+*LSE Impact Blog*, [Making research evaluation processes in Europe more transparent](https://blogs.lse.ac.uk/impactofsocialsciences/2018/07/03/making-research-evaluation-processes-in-europe-more-transparent/) | Jul 3, 2018
 
-*Altmetrics Blog*, #Altmetchat with Juan Pablo Alperin | Jun 8, 2018
+*Altmetrics Blog*, #Altmetchat with Juan Pablo Alperin | Jun 28, 2018
 
-*Jornal da UNICAMP*, Estudo indica idioma mais adecuado para compartir ciencia nas redes sociales | Apr 17, 2018
+*Jornal da UNICAMP*, [Estudo indica idioma mais adequado para compartilhar ciência nas redes sociais](https://www2.unicamp.br/unicamp/ju/noticias/2018/04/17/estudo-indica-idioma-mais-adequado-para-compartilhar-ciencia-nas-redes/) | Apr 17, 2018
 
-*Nature Index*, ‘Bronze’ open access supersedes green and gold | Mar 12, 2018
+*Nature Index*, [‘Bronze’ open access supersedes green and gold](https://www.nature.com/nature-index/news/bronze-open-access-supersedes-green-and-gold) | Mar 12, 2018
 
 *SFU News*, Best social media channels for distributing scholarly research | Feb 8, 2018
 
-*PLOS Blogs*, Open Access 2017: A Year of Stand-Offs, Showdowns, & Funders’ Own Journals | Jan 9, 2018
+*PLOS Blogs*, [Open Access 2017: A Year of Stand-Offs, Showdowns, & Funders’ Own Journals](https://absolutelymaybe.plos.org/2018/01/09/open-access-2017-a-year-of-stand-offs-showdowns-funders-own-journals/) | Jan 9, 2018
 
-*El Espectador*, Una oportunidad para pensar el acceso abierto desde América Latina | Dec 2, 2017
+*El Espectador*, [Una oportunidad para pensar el acceso abierto desde América Latina](https://www.elespectador.com/tecnologia/una-oportunidad-para-pensar-el-acceso-abierto-desde-america-latina-article-726364/) | Dec 2, 2017
 
-*Universo Abierto*, “Casi la mitad” de los trabajos de investigación recientes están en acceso abierto | Nov 23, 2017
+*Le Monde*, [Des chercheurs se mobilisent pour un accès gratuit aux publications](https://www.lemonde.fr/sciences/article/2017/11/06/des-chercheurs-se-mobilisent-pour-un-acces-gratuit-aux-publications_5210895_1650684.html) | Nov 6, 2017
 
-*Le Monde*, Des chercheurs se mobilisent pour un accès gratuit aux publications | Nov 6, 2017
+*The Scholarly Kitchen*, [Study Suggests Publisher Public Access Outpacing Open Access; Gold OA Decreases Citation Performance](https://scholarlykitchen.sspnet.org/2017/10/04/study-suggests-publisher-public-access-outpacing-open-access-gold-oa-decreases-citation-performance/) | Oct 4, 2017
 
-*Scholarly Kitchen*, Study Suggests Publisher Public Access Outpacing Open Access; Gold OA Decreases Citation Performance | Oct 4, 2017
+*Al-Fanar Media*, [Research Results Are Increasingly Available For Free](https://al-fanarmedia.org/2017/09/rising-number-research-results-available-free/) | Sep 29, 2017
 
-*Al-Fanar Media*, A Rising Number of Research Results Is Available Free | Sep 29, 2017
+*Universo Abierto*, [“Casi la mitad” de los trabajos de investigación recientes están en acceso abierto](https://universoabierto.org/2017/11/23/casi-la-mitad-de-los-trabajos-de-investigacion-recientes-estan-en-acceso-abierto/) | Aug 15, 2017
 
-*Quartz*, Soon, nobody will read academic journals illegally, because the studies worth reading will be free | Aug 9, 2017
+*Quartz*, [Soon, nobody will read academic journals illegally, because the studies worth reading will be free](https://qz.com/1049870/half-the-time-unpaywall-users-search-for-articles-that-are-legally-free-to-access) | Aug 9, 2017
 
 *Phys.org*, Two studies suggest trouble ahead for paywall journals | Aug 8, 2017
 
-*Nature News*, Half of papers searched for online are free to read | Aug 7, 2017
+*Nature News*, [Half of papers searched for online are free to read](https://www.nature.com/articles/nature.2017.22418) | Aug 7, 2017
 
-*The Scientist*, Open Access On the Rise: Study (Interview with co-author) | Aug 7, 2017
+*The Scientist*, [Open Access On the Rise: Study (Interview with co-author)](https://www.the-scientist.com/open-access-on-the-rise-study-31125) | Aug 6, 2017
 
-*Open and Shut?*, The State of Open Access: Some New Data (Interview with co-author) | Aug 3, 2017
+*Open and Shut?*, [The State of Open Access: Some New Data (Interview with co-author)](https://poynder.blogspot.com/2017/08/the-state-of-open-access-some-new.html) | Aug 3, 2017
 
 *Nature*, Trend Watch: The State of Open Access | Aug 2, 2017
 
