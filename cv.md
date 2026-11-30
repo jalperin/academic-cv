@@ -148,43 +148,46 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 **significance:** This edited volume offers a thorough exploration of the unique nature of Latin America's approach to scholarly communication; an approach that results in nearly universal open access. The book is the culmination of my dissertation project, where I shed light on the value of Latin America's Approach to Open Access, including the surprising finding that ⅓ of downloads to Latin American journals come from non-academics.
 
 ## MEDIA COVERAGE
-*El País*. [Questions mount over the world’s biggest scientific journal: 50,000 papers a year, AI-driven errors and millions in revenue](https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html)| Nov 30, 2026
+*El País*, [Questions mount over the world’s biggest scientific journal: 50,000 papers a year, AI-driven errors and millions in revenue](https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html) | Nov 30, 2026
 
-*The Conversation*. [Recherche : les grands éditeurs commerciaux demeurent hégémoniques dans l’écosystème scientifique, mais leur rôle évolue](https://theconversation.com/recherche-les-grands-editeurs-commerciaux-demeurent-hegemoniques-dans-lecosysteme-scientifique-mais-leur-role-evolue-291628)| Nov 16, 2026
+*The Conversation*, [Recherche : les grands éditeurs commerciaux demeurent hégémoniques dans l’écosystème scientifique, mais leur rôle évolue](https://theconversation.com/recherche-les-grands-editeurs-commerciaux-demeurent-hegemoniques-dans-lecosysteme-scientifique-mais-leur-role-evolue-291628) | Nov 16, 2026
 
-*University World News* [Open access fees could deepen global research inequalities](https://www.universityworldnews.com/post.php?story=20261030130035677)| Oct 30, 2026
+*University World News*, [Open access fees could deepen global research inequalities](https://www.universityworldnews.com/post.php?story=20261030130035677) | Oct 30, 2026
 
-*Nature*. [Hundreds of ‘free’ academic journals have started charging fees](https://www.nature.com/articles/d41586-026-02818-5)| Sept 22, 2026
+*Nature*, [Hundreds of ‘free’ academic journals have started charging fees](https://www.nature.com/articles/d41586-026-02818-5) | Sept 22, 2026
 
-*Science*. [U.S. agencies aren’t ready for the rising cost of making research papers free, report warns](https://www.science.org/content/article/u-s-agencies-aren-t-ready-rising-cost-making-research-papers-free-report-warns)| May 22, 2026
+*Science*, [U.S. agencies aren’t ready for the rising cost of making research papers free, report warns](https://www.science.org/content/article/u-s-agencies-aren-t-ready-rising-cost-making-research-papers-free-report-warns) | May 22, 2026
 
-*Nature*. [Why preprint servers are increasing moderation — and what that means for researchers](https://www.nature.com/articles/d41586-026-01203-6) | Apr 30, 2026
+*Nature*, [Why preprint servers are increasing moderation — and what that means for researchers](https://www.nature.com/articles/d41586-026-01203-6) | Apr 30, 2026
 
-*Undark*. [In Scientific Publishing, Who Should Foot the Bill?](https://undark.org/2026/01/07/apc-science-publishing/) | Jan 7, 2026
+*Undark*, [In Scientific Publishing, Who Should Foot the Bill?](https://undark.org/2026/01/07/apc-science-publishing/) | Jan 7, 2026
 
-*Inside HigherEd*. [Making Publicly Engaged Research Count: A New Pathway to Tenure](https://www.insidehighered.com/opinion/views/2025/12/11/new-publicly-engaged-research-pathway-tenure-opinion) | Dec 11, 2025
+*Inside HigherEd*, [Making Publicly Engaged Research Count: A New Pathway to Tenure](https://www.insidehighered.com/opinion/views/2025/12/11/new-publicly-engaged-research-pathway-tenure-opinion) | Dec 11, 2025
 
-*NiemanLab*. [Why right-wing authoritarians share news](https://www.niemanlab.org/2025/10/why-right-wing-authoritarians-share-news/) | Oct 17, 2025
+*Nature*, [To reform universities, first tackle global rankings](https://www.nature.com/articles/d41586-025-03636-x) | Nov 12, 2025
 
-*The Journalist’s Resource*. [Study sheds light on journalists’ knowledge of predatory journals](https://journalistsresource.org/home/study-sheds-light-on-journalists-knowledge-of-predatory-journals/) | Sep 30, 2025
+*NiemanLab*, [Why right-wing authoritarians share news](https://www.niemanlab.org/2025/10/why-right-wing-authoritarians-share-news/) | Oct 17, 2025
 
-*The Journalist’s Resource*. [How to spot predatory journals: 4 tips and 2 checklists](https://journalistsresource.org/home/how-to-spot-predatory-journals-4-tips-and-2-checklists/) | Sep 30, 2025
+*The Journalist’s Resource*, [Study sheds light on journalists’ knowledge of predatory journals](https://journalistsresource.org/home/study-sheds-light-on-journalists-knowledge-of-predatory-journals/) | Sep 30, 2025
 
-*Technology Networks*. [When Prestige Trumps Quality in Science Reporting](https://www.technologynetworks.com/tn/articles/when-prestige-trumps-quality-in-science-reporting-404531) | Sep 12, 2025
+*The Journalist’s Resource*, [How to spot predatory journals: 4 tips and 2 checklists](https://journalistsresource.org/home/how-to-spot-predatory-journals-4-tips-and-2-checklists/) | Sep 30, 2025
 
-*Retraction Watch*. [Weekend reads: ‘Europe’s largest paper mill?’; the ‘Paper Mill Iceberg’ of cancer research; why is Trump gutting research integrity agencies?](https://retractionwatch.com/2025/09/06/weekend-reads-europe-largest-paper-mill-cancer-research-trump-gutting-research-integrity-agencies/) | Sep 6, 2025
+*Technology Networks*, [When Prestige Trumps Quality in Science Reporting](https://www.technologynetworks.com/tn/articles/when-prestige-trumps-quality-in-science-reporting-404531) | Sep 12, 2025
 
-*Canadian Press [Globe and Mail, Toronto Star, CBC News, CTV News, Financial Post, CityNews Toronto, and others]*. [Canadians in several cities join ‘Tesla Takedown’ protests against Musk, Trump](https://www.thecanadianpressnews.ca/national/canadians-in-several-cities-join-tesla-takedown-protests-against-musk-trump/article_f8b59428-28ab-54d0-8398-fdef69fcc488.html) | Mar 13, 2025
+*Retraction Watch*, [Weekend reads: ‘Europe’s largest paper mill?’; the ‘Paper Mill Iceberg’ of cancer research; why is Trump gutting research integrity agencies?](https://retractionwatch.com/2025/09/06/weekend-reads-europe-largest-paper-mill-cancer-research-trump-gutting-research-integrity-agencies/) | Sep 6, 2025
+
+*Canadian Press [Globe and Mail, Toronto Star, CBC News, CTV News, Financial Post, CityNews Toronto, and others]*, [Canadians in several cities join ‘Tesla Takedown’ protests against Musk, Trump](https://www.thecanadianpressnews.ca/national/canadians-in-several-cities-join-tesla-takedown-protests-against-musk-trump/article_f8b59428-28ab-54d0-8398-fdef69fcc488.html) | Mar 13, 2025
 
 *Wall Street Journal*, [Scientists Take on Scholarly Journals With Walkouts, Scathing Letters and Delistings](https://www.wsj.com/business/media/scientific-journals-quality-publishers-6399fc95) | Mar 13, 2025
 
-*El País*, [Scientists paid large publishers over $1 billion in four years to have their studies published with open access](https://english.elpais.com/science-tech/2023-11-21/scientists-paid-large-publishers-over-1-billion-in-four-years-to-have-their-studies-published-with-open-access.html) | Nov 21, 2025
 
 *SustainOSS*, [Juan Pablo Alperin and John Willinsky on the Public Knowledge Project and Open Journal Systems](https://podcast.sustainoss.org/253) | Oct 25, 2024
 
-*Science*, Open for business | Aug 1, 2025
+*Science*, [Open for business](https://www.science.org/content/article/pay-publish-model-open-access-pricing-scientists) | Aug 1, 2024
 
 *Nature News*, [Will the Gates Foundation’s preprint-centric policy help open access?](https://www.nature.com/articles/d41586-024-00996-8) | Apr 4, 2024
+
+*El País*, [Scientists paid large publishers over $1 billion in four years to have their studies published with open access](https://english.elpais.com/science-tech/2023-11-21/scientists-paid-large-publishers-over-1-billion-in-four-years-to-have-their-studies-published-with-open-access.html) | Nov 21, 2023
 
 *The Scholarly Kitchen*, Kitchen Essentials: An Interview with Juan Pablo Alperin and John Willinsky of PKP | Nov 7, 2023
 
@@ -286,15 +289,15 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Nature*, Trend Watch: The State of Open Access | Aug 2, 2017
 
-*Revista Anfibia (Universidad Nacional de San Martin)*, Los Dueños de la ciencia | May 2017
+*Revista Anfibia (Universidad Nacional de San Martin)*, [Los Dueños de la ciencia](https://www.revistaanfibia.com/los-duenos-de-la-ciencia/) | May 15, 2017
 
 *Copyright Chat*, University of Illinois at Urbana-Champaign podcast | Mar 17, 2017
 
-*CONACYT Prensa*, ¿Cuál es el impacto social de las revistas científicas? | Mar 2, 2016
+*CONACYT Prensa*, [¿Cuál es el impacto social de las revistas científicas?](https://www.iisue.unam.mx/iisue/medios/AgencaCONACYT_AlejandroMarquez_020316.pdf) | Mar 2, 2016
 
-*Scholarly Kitchen*, Celebrating Five Years of Altmetrics | Oct 20, 2015
+*The Scholarly Kitchen*, [Celebrating Five Years of Altmetrics](https://scholarlykitchen.sspnet.org/2015/10/20/celebrating-five-years-of-altmetrics/) | Oct 20, 2015
 
-*Times Higher Education*, Part of problem, not solution, warns academic | Oct 7, 2015
+*Times Higher Education* [Altmetrics risk becoming part of problem, not solution, warns academic](https://www.timeshighereducation.com/news/altmetrics-risk-becoming-part-problem-not-solution-warns-academic) | Oct 7, 2015
 
 *Foro TV*, Fractal. Científico mundial | Aug 13, 2015
 
@@ -304,13 +307,13 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Universia*, Superior al que se registra interacionalmente | July 29, 2014
 
-*SciDev.*, Ciencia sudamericana subestimada | July 21, 2014
+*SciDev.*, [Ciencia sudamericana subestimada](https://www.scidev.net/america-latina/news/ciencia-sudamericana-subestimada/) | July 18, 2014
 
-*Pesquisa FAPESP*, Retweet or Perish | July 21, 2014
+*Pesquisa FAPESP*, [Retweet or Perish](https://revistapesquisa.fapesp.br/en/retweet-perish/) | July 21, 2014
 
 *Nature*, Brazil fêtes open-access site | Oct 22, 2013
 
-*Noticias Universidad de Costa Rica*, Especialista recomienda a investigadores utilizar redes de comunicación | May 15, 2012
+*Noticias Universidad de Costa Rica*, [Especialista recomienda a investigadores utilizar redes de comunicación](https://www.ucr.ac.cr/noticias/2012/05/15/especialista-recomienda-a-investigadores-utilizar-redes-de-comunicacion.html) | May 15, 2012
 
 *Stanford Daily*, Freeing Knowledge | Jan 26, 2011
 
