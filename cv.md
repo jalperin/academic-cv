@@ -378,7 +378,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] Simard, M.-A., Butler, L.-A., Alperin, J.P., & Haustein, S. We need to rethink the way we identify diamond open access journals in quantitative science studies. *Quantitative Science Studies*. doi: 10.1162/qss_c_00331
 
-- [peer-reviewed,journal] Fleerackers, A.^, Shores, K., ~Chtena, N~ & Alperin, J.P.^ Unreviewed science in the news: The evolution of preprint media coverage from 2014-2021. *Quantitative Science Studies*
+- [peer-reviewed,journal] Fleerackers, A.^, Shores, K., ~Chtena, N~ & Alperin, J.P.^ Unreviewed science in the news: The evolution of preprint media coverage from 2014-2021. *Quantitative Science Studies*. doi: 10.1162/qss_a_00282
 
 ### 2023
 
