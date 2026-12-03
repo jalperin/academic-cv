@@ -335,7 +335,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 ### 2026
 - [peer-reviewed,journal] Pradier, C., Céspedes, C., van Bellen, S., Alperin, J.P., Larivière, V. Who Needs National Journals? Dissemination Strategies in Canadian Scholarly Communication. *The Canadian Journal of Information and Library Science*. doi: 10.5206/cjils-rcsib.v49i2.24726
   
-- [peer-reviewed,journal] ~Donathan II, D~^, Alperin, J.P.^, Nason, M., Tullney, M., & Shi, J. Evaluating Multilingual Metadata Quality in Crossref. *Journal of Librarianship and Scholarly Communications*. 
+- [peer-reviewed,journal] ~Donathan II, D~^, Alperin, J.P.^, Nason, M., Tullney, M., & Shi, J. Evaluating Multilingual Metadata Quality in Crossref. *Journal of Librarianship and Scholarly Communications*. doi: 10.31274/jlsc.19779
 
 ### 2025
 - [peer-reviewed,journal] ~Chavarro, D~^, Alperin, J.P.^ & Willinsky, J. On the open road to universal indexing: OpenAlex and Open Journal Systems. *Quantitative Science Studies*. doi: 10.1162/QSS.a.17
@@ -368,13 +368,11 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] Barata, G., ~Oliveira, M~, Peixoto, T., Caetano Almeida, C., Fernandes Mazoni, A., Costas Comesana, R., & Alperin, J.P. Comunicado de imprensa como indicador de atenção social qualificada da ciência: A construção de um banco de dados e suas potencialidades. *Liinc em Revista*, 20(1), doi: 10.18617/89te9k42
 
-- [peer-reviewed,conference] Alperin, J.P., Portenoy, J., Demes, K., Larivière, V., & Haustein, S. (Sept 20). An analysis of the suitability of OpenAlex for bibliometric analyses. Science and Technology Indicators Conference. Berlin. (arXiv: `2404.17663`).
-
 - [peer-reviewed,journal] ~Oliveira, M~, Barata, G., Fleerackers, A, Alperin, J.P., Falade, B., & Bauer, M. W. Bridging science communication and open science—Working inclusively toward the common good. *Frontiers in Communication*, 9. doi: 10.3389/fcomm.2024.1473268
 
 - [peer-reviewed,journal] Maggio, L. A., ~Chtena, N~, Alperin, J.P., Moorhead, L., & Willinsky, J.“The best home for this paper”: A qualitative study of how authors select where to submit manuscripts. *Perspectives in Medical Education*. doi: 10.5334/pme.1517
 
-- [peer-reviewed,journal] Ng, J. et al. Publisher preferences for a journal transparency tool: A modified three-round Delphi study (13:915). *F1000Research*. doi: 10.12688/f1000research.154408.1
+- [peer-reviewed,journal] Ng, J. Y., Liu, H., Masood, M., Farin, R., Messih, M., Perez, A., Aalbersberg, Ij. J., Alperin, J., Bryson, G. L., Chen, Q., Ehrlich, A., Iorio, A., Meester, W. J., Willinsky, J., Grudniewicz, A., Cobo, E., Cranston, I., Cress, P. E., Gunn, J., … Moher, D. Publisher preferences for a journal transparency tool: A modified three-round Delphi study (13:915). *F1000Research*. doi: 10.12688/f1000research.154408.2
 
 - [peer-reviewed,journal] Simard, M.-A., Butler, L.-A., Alperin, J.P., & Haustein, S. We need to rethink the way we identify diamond open access journals in quantitative science studies. *Quantitative Science Studies*. doi: 10.1162/qss_c_00331
 
@@ -384,7 +382,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] ~Atef, N~^, ~~Fleerackers, A.~~ ^, & Alperin, J.P.^ Why Do Health Professionals Create Contenton Social Media? Uses and Gratifications of Egyptian "Physician Vloggers" on YouTube. *The Journal of Social Media in Society*. {gs:mKu_rENv82IC}
 
-- [peer-reviewed,journal] ~Cobey, K~, et al. Community consensus on core open science practices to monitor in biomedicine. *PLOS Biology*. doi: 10.1371/journal.pbio.3001949
+- [peer-reviewed,journal] ~Cobey, K. D.~, Haustein, S., Brehaut, J., Dirnagl, U., Franzen, D. L., Hemkens, L. G., Presseau, J., Riedel, N., Strech, D., Alperin, J. P., Costas, R., Sena, E. S., van Leeuwen, T., Ardern, C. L., Bacellar, I. O., Camack, N., Britto Correa, M., Buccione, R., Cenci, M. S., … Moher, D. (2023). Community consensus on Core Open Science Practices to monitor in biomedicine. *PLOS Biology, 21*(1). doi: 10.1371/journal.pbio.3001949
 
 - [peer-reviewed,journal] ~Atef, N~, ~~Fleerackers, A.~~, & Alperin, J.P.^ “Influencers” or “Doctors”? Physicians’ Presentation of Self in YouTube and Facebook Videos. *International Journal of Communication*. {gs:-7ulzOJl1JYC}
 
@@ -398,7 +396,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] ~~Khanna, S., Ball, J.,~~ Alperin, J.P. & WIllinsky, J. Recalibrating the scope of scholarly publishing: a modest step in a vast decolonization process. *Quantiative Science Studies*. doi: 10.1162/qss_a_00228
 
-- [peer-reviewed,journal] ~~Fleerackers, A.~~, Moorhead, L., Maggio, L., ~~Fagan, K.~~ & Alperin, J.P. Science in motion: A qualitative analysis of journalists’ use and perception of preprints. *PLOS One*. doi: 10.1371/journal.pone.0277769
+- [peer-reviewed,journal] ~~Fleerackers, A.~~, Moorhead, L., Maggio, L., ~~Fagan, K.~~, & Alperin, J.P. Science in motion: A qualitative analysis of journalists’ use and perception of preprints. *PLOS One*. doi: 10.1371/journal.pone.0277769
 
 - [chapter] ~Ebrahimzadeh, S~, Alperin, J.P. & Haustein, S. Social media and altmetrics. In Handbook on Research Assessment in the Social Sciences. Edward Elgar Publishing
 
@@ -415,8 +413,6 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 - [peer-reviewed,journal] ~~Morales, E.~~, McKiernan, E.C., Niles, M.T., Schimanski, L.A. & Alperin, J.P.^ How faculty define quality, prestige, and impact in research. *PLOS One*. doi: 10.1371/journal.pone.0257340
 
 - [peer-reviewed,journal] ~~Rozemblum, C.~~, Alperin, J.P. & Unzurrunzaga, C. Las limitaciones de Scopus como fuente de indicadores: Buscando una visibilidad integral para revistas argentinas en ciencias sociales. *e-Ciencias de la Información*. doi: 10.15517/eci.v11i2.44300
-
-- [peer-reviewed,conference] ~~Fleerackers, A.~~, Riedlinger, M., Ahmed, R., Maggio, L., & Alperin, J.P. (May 27-31). Sharing uncertain science: Mapping the media coverage of COVID-19 preprints on Facebook and Twitter. 71st Annual ICA Conference, Engaging the Essential Work of Care: Communication, Connectedness, and Social Justice. Online
 
 - [peer-reviewed,journal] ~Malički, M~, Costello, J., Alperin, J.P., & Maggio, L.A. From amazing work to I beg to differ: analysis of bioRxiv preprints that received one public comment till September 2019. *Biochemia Medica*. {gs:30}
 
@@ -701,6 +697,8 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 - [invited,keynote] Alperin, J.P. (October 23). Addressing structural inequalities in bibliographic sources. *BIREDIAL*. Santiago, Chile.
 
 - [invited] Alperin, J.P. (September 22). Addressing structural inequalities in research information. *Barcelona Declaration on Research Information*. Paris, France.
+
+- [peer-reviewed] Alperin, J.P., Portenoy, J., Demes, K., Larivière, V., & Haustein, S. (Sept 20). An analysis of the suitability of OpenAlex for bibliometric analyses. *Science and Technology Indicators Conference*. Berlin, Germany. (arXiv: `2404.17663`).
 
 - [invited] Alperin, J.P. (September 14). Paying to Publish. *Latin American Open Science Forum*. Online.
 
