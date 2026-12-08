@@ -398,7 +398,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] ~~Fleerackers, A.~~, Moorhead, L., Maggio, L., ~~Fagan, K.~~, & Alperin, J.P. Science in motion: A qualitative analysis of journalists’ use and perception of preprints. *PLOS One*. doi: 10.1371/journal.pone.0277769
 
-- [chapter] ~Ebrahimzadeh, S~, Alperin, J.P. & Haustein, S. Social media and altmetrics. In Handbook on Research Assessment in the Social Sciences. Edward Elgar Publishing
+- [chapter] ~Ebrahimzadeh, S~, Alperin, J.P. & Haustein, S. Social media and altmetrics. In *Handbook on Research Assessment in the Social Sciences*. Edward Elgar Publishing. doi: 10.4337/9781800372559.00020 
 
 - [peer-reviewed,journal] ~~Fleerackers, A.~~, Haustein, S., & Alperin, J.P.^ Identifying science in the news: An assessment of the precision and recall of Altmetric.com news mention data. *Scientometrics*. doi: 10.1007/s11192-022-04510-7
 
@@ -406,7 +406,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] ~Dawson, D~, ~~Morales, E.~~, McKiernan, E.C., Niles, M.T., Schimanski, L.A. & Alperin, J.P.^ The role of collegiality in academic review, promotion, and tenure. *PLOS One*. doi: 10.1371/journal.pone.0265506
 
-- [chapter] Alperin, J.P.^, Schimanski, L.A., ~~La, M.~~, Niles, M.T., & McKiernan, E.C. The value of data and other non-traditional scholarly outputs in academic review, promotion, and tenure. In Open Handbook of Linguistic Data Management. MIT Press.
+- [chapter] Alperin, J.P.^, Schimanski, L.A., ~~La, M.~~, Niles, M.T., & McKiernan, E.C. The value of data and other non-traditional scholarly outputs in academic review, promotion, and tenure. In *Open Handbook of Linguistic Data Management*. MIT Press. doi: 10.7551/mitpress/12200.003.0017
 
 ### 2021
 
@@ -418,9 +418,9 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 - [peer-reviewed,journal] ~~Fleerackers, A.~~, Riedlinger, M., Moorhead, L., Ahmed, R. & Alperin, J.P.^ Communicating scientific uncertainty during COVID-19: An investigation into the use of preprints by digital media outlets. *Health Communication*. doi: 10.1080/10410236.2020.1864892
 
-### 2020
+- [chapter] Reilly, K.M.A. & Alperin, J.P. A Stewardship Approach to Theorizing Open Data for Development. In *Critical Perspectives on Open Development: Empirical Interrogation of Theory Construction*. MIT Press. doi: 10.7551/mitpress/11480.003.0005
 
-- [chapter] Reilly, K.M.A. & Alperin, J.P. A Stewardship Approach to Theorizing Open Data for Development. In *Open Data for Development*. MIT Press.
+### 2020
 
 - [peer-reviewed,journal] ~~Matthias, L.~~, ~~Fleerackers, A.~~ & Alperin, J.P.^ Framing science: How opioid research is presented in online news media. *Frontiers in Communication*. doi: 10.3389/fcomm.2020.00064/
 
