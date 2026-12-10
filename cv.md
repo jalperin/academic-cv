@@ -1007,11 +1007,11 @@ Latin American Open Access Publishing Workshop Series, nine countries | 2007-201
 
 ### POST-DOCTORAL SUPERVISION
 
-**Maxime Mbogning Fonkou** | 2025-present
-
 **Diego Chavarro** | 2024-present
 
-**Natascha Chtena** | 2022-2026
+**Natascha Chtena** | 2022-present
+
+**Maxime Mbogning Fonkou** | 2025-2026
 
 **Noha Atef** | 2021
 
@@ -1051,13 +1051,13 @@ Latin American Open Access Publishing Workshop Series, nine countries | 2007-201
 
 **Chantal Ripp** | 2024-present
 
+**Saskia van Walsum | 2024–present
+
 **Alice Fleerackers** | 2019-2023
 
 **Cecilia Rozemblum** | 2018-2024
 
 ### DOCTORAL COMMITTEE MEMBER
-
-Saskia Van Walsum | 2024-present
 
 Courtney Onstad | 2021-present
 
