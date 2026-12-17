@@ -292,6 +292,8 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 *Copyright Chat*, University of Illinois at Urbana-Champaign podcast | Mar 17, 2017
 
+*FORCE 11 Blog*, [Open Access as Inclusion: An Interview with Juan Pablo Alperin](https://force11.org/post/open-access-as-inclusion-an-interview-with-juan-pablo-alperin/) | Mar 18, 2016
+
 *CONACYT Prensa*, [¿Cuál es el impacto social de las revistas científicas?](https://www.iisue.unam.mx/iisue/medios/AgencaCONACYT_AlejandroMarquez_020316.pdf) | Mar 2, 2016
 
 *The Scholarly Kitchen*, [Celebrating Five Years of Altmetrics](https://scholarlykitchen.sspnet.org/2015/10/20/celebrating-five-years-of-altmetrics/) | Oct 20, 2015
