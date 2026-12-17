@@ -148,6 +148,10 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 **significance:** This edited volume offers a thorough exploration of the unique nature of Latin America's approach to scholarly communication; an approach that results in nearly universal open access. The book is the culmination of my dissertation project, where I shed light on the value of Latin America's Approach to Open Access, including the surprising finding that ⅓ of downloads to Latin American journals come from non-academics.
 
 ## MEDIA COVERAGE
+*STAT*, [The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?](https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/) | Dec 9, 2026
+
+*Radical Access*, [Open Education at SFU: Learnings and celebrations](https://www.lib.sfu.ca/help/publish/scholarly-publishing/radical-access/open-education-celebration) | Nov 27, 2026
+
 *El País*, [Questions mount over the world’s biggest scientific journal: 50,000 papers a year, AI-driven errors and millions in revenue](https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html) | Nov 30, 2026
 
 *The Conversation*, [Recherche : les grands éditeurs commerciaux demeurent hégémoniques dans l’écosystème scientifique, mais leur rôle évolue](https://theconversation.com/recherche-les-grands-editeurs-commerciaux-demeurent-hegemoniques-dans-lecosysteme-scientifique-mais-leur-role-evolue-291628) | Nov 16, 2026
@@ -179,7 +183,6 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 *Canadian Press [Globe and Mail, Toronto Star, CBC News, CTV News, Financial Post, CityNews Toronto, and others]*, [Canadians in several cities join ‘Tesla Takedown’ protests against Musk, Trump](https://www.thecanadianpressnews.ca/national/canadians-in-several-cities-join-tesla-takedown-protests-against-musk-trump/article_f8b59428-28ab-54d0-8398-fdef69fcc488.html) | Mar 16, 2025
 
 *Wall Street Journal*, [Scientists Take on Scholarly Journals With Walkouts, Scathing Letters and Delistings](https://www.wsj.com/business/media/scientific-journals-quality-publishers-6399fc95) | Mar 13, 2025
-
 
 *SustainOSS*, [Juan Pablo Alperin and John Willinsky on the Public Knowledge Project and Open Journal Systems](https://podcast.sustainoss.org/253) | Oct 25, 2024
 
@@ -639,6 +642,8 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 
 ## PRESENTATIONS
 ### 2026 
+- [invited] Alperin, J.P. (December 3). Más allá de la etiqueta: cómo se organizan y sostienen las revistas diamante. *Workshop CECIC, Universidad Nacional de Cuyo.* Mendoza, Argentina.
+
 - [invited] Alperin, J.P. (November 25). Emerging Approaches in Scientometrics for Monitoring Inequalities and Information Justice. *9th Congress of Information Science Professionals*. Online. 
 
 - [invited,keynote] Alperin, J.P. (November 20). Comunicando Ciencia en América Latina: revistas académicas, acceso abierto e infraestructuras que dan voz a la región. *XI Congreso Internacional IDI-UNICyT 2026*. Online.
@@ -948,6 +953,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 *Course*. **PUB101: Publication of Self in Everyday Life**, Undergraduate | 2014
 
 ### GUEST LECTURES
+*Guest Lecture*. **Universidad Nacional de Cuyo: Principios de bibliometría y análisis geométrico de datos sociales** | 2026
 
 *Guest Lecture*. **University of Ottawa: Open Access** | 2025
 
