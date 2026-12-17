@@ -343,6 +343,8 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 ### 2025
 - [peer-reviewed,journal] ~Chavarro, D~^, Alperin, J.P.^ & Willinsky, J. On the open road to universal indexing: OpenAlex and Open Journal Systems. *Quantitative Science Studies*. doi: 10.1162/QSS.a.17
 
+- [peer-reviewed, journal] van Bellen, S., Alperin, J.P. & Larivière, V. Scholarly publishing’s hidden diversity: How exclusive databases sustain the oligopoly of academic publishers. *PLOSOne*. doi: 10.1371/journal.pone.0327015
+
 - [peer-reviewed,journal] ~Benson Marshall, M~, Pinfield, S., Abott, P., Cox, A., Alperin, J.P., et al. “It’s messy and it’s massive”: How has the open science debate developed in the post-COVID era? *F1000*. doi: 10.12688/f1000research.162577.1
 
 - [peer-reviewed,journal] Chtena, N.^, Alperin, J.P.^, ~~Morales, E.~~, ~Fleerackers, A~, ~Dorsch, I~, Pinfield, S. & ~~Simard, M-A.~~ Towards an inclusive Open Science: examining EDI and public participation in policy documents across Europe and the Americas. *Royal Society Open Science*. doi: 10.1098/rsos.240857
@@ -536,7 +538,9 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 ### NON-TRADITIONAL OUTPUTS
 
 ### 2026
-- Alperin, J.P. & van Zyl, K. D2.1_Comparative Analysis of Quality Support Instruments and Evaluation Systems. *Zenodo*. doi: 10.5281/zenodo.23062130
+- Alperin, J.P. Making research published with OJS count: A key milestone on the road to universal indexing. *PKP News* [link](https://pkp.sfu.ca/2026/10/15/openalex-ojs-journal-discoverability/)
+
+- Alperin, J.P. & van Zyl, K. Comparative Analysis of Quality Support Instruments and Evaluation Systems. *Zenodo*. doi: 10.5281/zenodo.23062130
   
 - Matthias, L., Chavarro, D., Schares, E., Alperin, J. P., Rose, M. A., Frost, M., Camargo, F., Höfting, J., Butler, L.-A., Schönfelder, N., & Haustein, S. An open dataset of article processing charges from 14 scholarly publishers, 2019–2025. *Harvard Dataverse*. doi: 10.7910/DVN/AZ985C 
   
