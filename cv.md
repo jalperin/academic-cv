@@ -343,6 +343,8 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 ### 2025
 - [peer-reviewed,journal] ~Chavarro, D~^, Alperin, J.P.^ & Willinsky, J. On the open road to universal indexing: OpenAlex and Open Journal Systems. *Quantitative Science Studies*. doi: 10.1162/QSS.a.17
 
+- [journal] Niño de Rivera, A. C., Clinio, A. & Alperin, J.P. Do Acesso Aberto à Ciência Aberta: Lições do PKP a partir da América Latina. *SciELO Preprints*. doi: 10.1590/SciELOPreprints.13026
+
 - [peer-reviewed, journal] van Bellen, S., Alperin, J.P. & Larivière, V. Scholarly publishing’s hidden diversity: How exclusive databases sustain the oligopoly of academic publishers. *PLOSOne*. doi: 10.1371/journal.pone.0327015
 
 - [peer-reviewed,journal] ~Benson Marshall, M~, Pinfield, S., Abott, P., Cox, A., Alperin, J.P., et al. “It’s messy and it’s massive”: How has the open science debate developed in the post-COVID era? *F1000*. doi: 10.12688/f1000research.162577.1
@@ -538,7 +540,7 @@ Alperin, J.P. & Fischman, G.E. (eds.) (2015). Made in Latin America: Open Access
 ### NON-TRADITIONAL OUTPUTS
 
 ### 2026
-- Alperin, J.P. Making research published with OJS count: A key milestone on the road to universal indexing. *PKP News* [link](https://pkp.sfu.ca/2026/10/15/openalex-ojs-journal-discoverability/)
+- Alperin, J.P. Making research published with OJS count: A key milestone on the road to universal indexing. *Public Knowledge Project* [link](https://pkp.sfu.ca/2026/10/15/openalex-ojs-journal-discoverability/)"
 
 - Alperin, J.P. & van Zyl, K. Comparative Analysis of Quality Support Instruments and Evaluation Systems. *Zenodo*. doi: 10.5281/zenodo.23062130
   
